@@ -1,0 +1,16 @@
+data/
+results/
+pretrained/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.log
+events.out.tfevents*
+__pycache__/
+*.pyc
+.DS_Store
+datasets/
+cityscapes_zips/
+wandb/
+logs/
